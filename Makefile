@@ -10,9 +10,9 @@ PROGRAM	= $(shell pwd)
 all: $(CLASS)
 
 test: $(CLASS)
-	$(JAVA) SearchWord Java
-	$(JAVA) SearchWord latest
-	$(JAVA) SearchWord Microsoft
+	$(JAVA) SearchWord java.txt Java
+	$(JAVA) SearchWord java.txt latest
+	$(JAVA) SearchWord java.txt Microsoft
 
 $(CLASS): $(SRC)
 	$(JAVAC) $(SRC)
